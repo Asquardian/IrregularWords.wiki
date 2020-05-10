@@ -8,7 +8,7 @@ Programm was written on C++
 Compiler: g++
 Test: Google Tets Framework
 
-# #Requirements:
+# Requirements:
 
 FIGlet(for menu)
 Ubuntu 18.04.3LTS
