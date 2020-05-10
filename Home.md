@@ -1,5 +1,4 @@
-### Welcome to the VerbsChecker wiki! ###
-
+# Welcome to the VerbsChecker wiki! 
 ![VerbsChecker logo](https://repository-images.githubusercontent.com/256248639/eaafb080-9099-11ea-8ee2-35fe176da828)
 
 ## VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh.
@@ -8,7 +7,7 @@ Programm was written on C++
 Compiler: g++
 Test: Google Tets Framework
 
-# Requirements:
+### Requirements:
 
 FIGlet(for menu)
 
@@ -16,7 +15,7 @@ Ubuntu 18.04.3LTS
 
 Google Test
 
-# Main information:
+### Main information:
 Commands you can see on a programm's title screen
 
 Use "make" to make programm 
@@ -43,12 +42,12 @@ And also you can exit by Exit command
 
 In menu you can write words in menu from capital and undercase letters
 
-# Using of system commands
+### Using of system commands
 system("clear") clears terminal
 system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
 sleep("valvue") delay for a "valvue" seconds
 
-# Files
+### Files
 continue.forge has a information about last word in AllInclude or Continue
 
 stat.forge has a last score
