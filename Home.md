@@ -2,7 +2,8 @@
 
 ![VerbsChecker logo](https://repository-images.githubusercontent.com/256248639/eaafb080-9099-11ea-8ee2-35fe176da828)
 
-##VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh. Programm starts in interactive mode.##
+## VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh.## 
+Programm starts in interactive mode.
 Programm was written on C++
 Compiler: g++
 Test: Google Tets Framework
