@@ -11,9 +11,12 @@ Test: Google Tets Framework
 # Requirements:
 
 FIGlet(for menu)
+
 Ubuntu 18.04.3LTS
+
 Google Test
 
+# Main information:
 Commands you can see on a programm's title screen
 
 Use "make" to make programm 
@@ -40,10 +43,12 @@ And also you can exit by Exit command
 
 In menu you can write words in menu from capital and undercase letters
 
+# Using of system commands
 system("clear") clears terminal
 system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
 sleep("valvue") delay for a "valvue" seconds
 
+# Files
 continue.forge has a information about last word in AllInclude or Continue
 
 stat.forge has a last score
