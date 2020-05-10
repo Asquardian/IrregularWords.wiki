@@ -45,7 +45,11 @@ system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
 sleep("valvue") delay for a "valvue" seconds
 
 continue.forge has a information about last word in AllInclude or Continue
+
 stat.forge has a last score
+
 NumName.forge has a information about save slots
+
 irregular.forge has all irregular words
+
 score.forge has a progress
