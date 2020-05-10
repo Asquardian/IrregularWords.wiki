@@ -20,13 +20,15 @@
 ### Main information:
 Commands you can see on a programm's title screen
 
-Use "make" to make programm 
+Use "make Build" to make programm 
 
 Programm will be in "bin" directory 
 
-Use "make Test" to make a test
+Use "make testall" to make a test
 
-Use ./VerbsChecker.exe to start
+Use cd bin; ./VerbsChecker.exe or "make" to start programm
+
+Use cd tets; ./test.exe or "make runtest" to run test
 
 Mode AllInclude and Random is very similar. You can continue from your last word with it
 
