@@ -2,7 +2,7 @@
 ![VerbsChecker logo](https://repository-images.githubusercontent.com/256248639/eaafb080-9099-11ea-8ee2-35fe176da828)
 
 ## VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh.
-Programm starts in interactive mode.
+* Programm starts in interactive mode.
 * Programm was written on C++
 * Compiler: g++
 * Test: Google Tets Framework
@@ -63,5 +63,13 @@ _sleep("valvue")_ delay for a "valvue" seconds
 **irregular.forge** has all irregular words
 
 **score.forge** has a progress
+
+***
+
+# Difference of Experimental and Common versions
+
+Common output clears terminal and has delay
+
+Experimental output is little different:its don't clear terminal and has no delay
 
 ***
