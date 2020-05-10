@@ -34,6 +34,10 @@ Mode Random is randomly select word in list to check. Its will continue for 12 t
 
 You should to write all words in AllInclude, Continue and Random modes from a capital letter
 
+If it has 2 forms (Singular or Plural) write it with no spaces through the "/" 
+
+For example: _Was/Were_
+
 By command Now you can check your current score
 
 By command Progress your can see your score, saved with Save. It has a 2 slots, and you can't change it. Also you need to clean your progress after 2 times.
