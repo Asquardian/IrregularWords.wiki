@@ -1,6 +1,6 @@
 ![VerbsChecker logo](https://repository-images.githubusercontent.com/256248639/eaafb080-9099-11ea-8ee2-35fe176da828)
 
-##VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh.
+##VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh. Programm starts in interactive mode.
 
 #Requirements:
 
@@ -31,3 +31,15 @@ By command Progress your can see your score, saved with Save. It has a 2 slots, 
 You can exit in menu with ExitMenu command
 
 And also you can exit by Exit command
+
+In menu you can write words in menu from capital and undercase letters
+
+system("clear") clears terminal
+system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
+sleep("valvue") delay for a "valvue" seconds
+
+continue.forge has a information about last word in AllInclude or Continue
+stat.forge has a last score
+NumName.forge has a information about save slots
+irregular.forge has all irregular words
+score.forge has a progress
