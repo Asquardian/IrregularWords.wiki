@@ -3,17 +3,19 @@
 
 ## VerbsChecker is programm for checking your knowledge of irregular verbs in engilsh.
 Programm starts in interactive mode.
-Programm was written on C++
-Compiler: g++
-Test: Google Tets Framework
+* Programm was written on C++
+* Compiler: g++
+* Test: Google Tets Framework
+
+***
 
 ### Requirements:
 
-FIGlet(for menu)
+* FIGlet(for menu)
 
-Ubuntu 18.04.3LTS
+* Ubuntu 18.04.3LTS
 
-Google Test
+* Google Test
 
 ### Main information:
 Commands you can see on a programm's title screen
@@ -42,18 +44,22 @@ And also you can exit by Exit command
 
 In menu you can write words in menu from capital and undercase letters
 
+***
+
 ### Using of system commands:
 system("clear") clears terminal
 system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
 sleep("valvue") delay for a "valvue" seconds
 
 ### Files:
-continue.forge has a information about last word in AllInclude or Continue
+**continue.forge** has a information about last word in AllInclude or Continue
 
-stat.forge has a last score
+**stat.forge** has a last score
 
-NumName.forge has a information about save slots
+**NumName.forge** has a information about save slots
 
-irregular.forge has all irregular words
+**irregular.forge** has all irregular words
 
-score.forge has a progress
+**score.forge** has a progress
+
+***
