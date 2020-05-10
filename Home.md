@@ -48,7 +48,9 @@ In menu you can write words in menu from capital and undercase letters
 
 ### Using of system commands:
 system("clear") clears terminal
+
 system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
+
 sleep("valvue") delay for a "valvue" seconds
 
 ### Files:
