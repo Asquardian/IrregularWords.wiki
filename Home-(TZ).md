@@ -47,11 +47,11 @@ In menu you can write words in menu from capital and undercase letters
 ***
 
 ### Using of system commands:
-system("clear") clears terminal
+_system("clear") clears terminal_
 
-system("figlet VerbsChecker") writes VerbsChecker in ASCII art big
+_system("figlet VerbsChecker")_ writes VerbsChecker in ASCII art big
 
-sleep("valvue") delay for a "valvue" seconds
+_sleep("valvue")_ delay for a "valvue" seconds
 
 ### Files:
 **continue.forge** has a information about last word in AllInclude or Continue
