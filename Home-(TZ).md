@@ -24,7 +24,7 @@ Use "make Build" to make programm
 
 Programm will be in "bin" directory 
 
-Use "make testall" to make a test
+Use "make check" to make a test
 
 Use cd bin; ./VerbsChecker.exe or "make" to start programm
 
@@ -32,7 +32,7 @@ Use cd tets; ./test.exe or "make runtest" to run test
 
 Mode AllInclude and Random is very similar. You can continue from your last word with it
 
-Mode Random is randomly select word in list to check. Its will continue for 12 times
+Mode Random is randomly select word in list to check. Its will continue for 12 times or less
 
 You should to write all words in AllInclude, Continue and Random modes from a capital letter
 
@@ -53,7 +53,7 @@ In menu you can write words in menu from capital and undercase letters
 ***
 
 ### Using of system commands:
-_system("clear") clears terminal_
+_system("clear")_ clears terminal
 
 _system("figlet VerbsChecker")_ writes VerbsChecker in ASCII art big
 
