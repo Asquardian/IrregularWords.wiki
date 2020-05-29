@@ -64,7 +64,7 @@ _sleep("valvue")_ delay for a "valvue" seconds
 
 **stat.forge** has a last score
 
-**NumName.forge** has a information about save slots
+**NumName.forge** has a information about save slots // In previous versions and on experimental
 
 **irregular.forge** has all irregular words
 
@@ -76,6 +76,12 @@ _sleep("valvue")_ delay for a "valvue" seconds
 
 Common output clears terminal and has delay
 
-Experimental output is little different:its don't clear terminal and has no delay
+Experimental output is little different:its don't clear terminal and has no delay. Also experimental version not supported now.
+
+***
+About test
+
+***
+Test was made on main functions besides Random. In test you can find TEST(WordsTest, TimeTest). There are test on preformance and time. Current result is 4ms (Build #149 on master branch in Travis, release-v1.1).
 
 ***
