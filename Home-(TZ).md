@@ -1,3 +1,5 @@
+
+***
 # Welcome to the VerbsChecker wiki! 
 ![VerbsChecker logo](https://repository-images.githubusercontent.com/256248639/eaafb080-9099-11ea-8ee2-35fe176da828)
 
@@ -59,15 +61,15 @@ _system("figlet VerbsChecker")_ writes VerbsChecker in ASCII art big
 _sleep("valvue")_ delay for a "valvue" seconds
 
 ### Files:
-**continue.forge** has a information about last word in AllInclude or Continue
+> **continue.forge** has a information about last word in AllInclude or Continue
 
-**stat.forge** has a last score
+> **stat.forge** has a last score
 
-**NumName.forge** has a information about save slots // In previous versions and on experimental
+> **NumName.forge** has a information about save slots // In previous versions and on experimental
 
-**irregular.forge** has all irregular words
+> **irregular.forge** has all irregular words
 
-**score.forge** has a progress
+> **score.forge** has a progress
 
 ***
 
