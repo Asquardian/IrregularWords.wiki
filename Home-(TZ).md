@@ -28,7 +28,7 @@ Use "make check" to make a test
 
 Use cd bin; ./VerbsChecker.exe or "make" to start programm
 
-Use cd tets; ./test.exe or "make runtest" to run test
+Use cd build; ./test.exe or "make runtest" to run test
 
 Mode AllInclude and Random is very similar. You can continue from your last word with it
 
